@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-21",
+  "number": 21,
+  "weekday": "Montag",
+  "title": "Das Nadelöhr, das noch zählt, und die Brücke, die den Zug verliert",
+  "subtitle": "In dem das Wasser weiter den Atem anhalten lässt, während im Osten eine Brücke unter Feuer steht und die Stimmen die Weihnachtspause schon nennen.",
+  "lede": "Was gestern geschah, wird heute weitererzählt.",
+  "readMinutes": 8,
+  "threads": [
+    {
+      "id": "A",
+      "since": "Strang A · seit Feb. 2026",
+      "title": "Der Iran-Krieg und das Nadelöhr",
+      "summary": "Verkehr weiter Bruchteil (8 AIS am 20.12., 1 Tanker; 7-Tage ~10 vs. ~85). Zwei Schiffe von Projektilen getroffen, Feuer. Autobombe bei Teheran. Keine Klausel.",
+      "status": "offen · verschärft"
+    },
+    {
+      "id": "C",
+      "since": "Strang C · seit 2022",
+      "title": "Das östliche Feld",
+      "summary": "Saporischschja: 4–5 Tote durch Drohnen. Ukraine trifft Kertsch-Brücke erneut, Eisenbahn gestoppt. Weihnachts-Waffenruhen angekündigt. Kämpfe laufen.",
+      "status": "andauernd"
+    },
+    {
+      "id": "H",
+      "since": "Strang H · seit 3. Okt.",
+      "title": "Das Horn vor der Stadt",
+      "summary": "Kein neuer Zuwachs. Ruht.",
+      "status": "ruhend"
+    },
+    {
+      "id": "I",
+      "since": "Strang I · seit 5. Okt.",
+      "title": "Die Urne, die nicht reicht",
+      "summary": "Kein Zuwachs. Ruht. Schließen vorschlagen.",
+      "status": "ruhend"
+    },
+    {
+      "id": "J",
+      "since": "Strang J · seit 27. Okt.",
+      "title": "Die Urne in Jerusalem",
+      "summary": "Kein neuer Zuwachs. Ruht.",
+      "status": "ruhend"
+    }
+  ],
+  "figures": [
+    {
+      "role": "Die Stimme, die die Pause nennt",
+      "name": "Wolodymyr Selenskyj",
+      "text": "Zählt die Toten in Saporischschja und spricht von den kurzen Waffenruhen, die kommen sollen, während die Brücke unter Feuer steht."
+    },
+    {
+      "role": "Die Schiffe in der Enge",
+      "name": "Bulk Carrier und Tanker",
+      "text": "Werden von Projektilen getroffen; Feuer bricht aus, der Verkehr bleibt ein Bruchteil."
+    }
+  ],
+  "sources": [
+    {
+      "id": "q1",
+      "text": "hormuz.now, 20./21. Dez. 2026: 8 AIS-sichtbare kommerzielle Durchfahrten am 20. (1 Tanker), 7-Tage-Schnitt ~10 vs. ~85 vor Krise; Status Restricted.",
+      "url": "https://hormuz.now/traffic/2026-12-20"
+    },
+    {
+      "id": "q2",
+      "text": "Reuters, 20./21. Dez. 2026: Zwei Schiffe (Bulk Carrier und Tanker) in der Straße von Hormus von Projektilen getroffen, Feuer an Bord, keine Opfer gemeldet.",
+      "url": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/"
+    },
+    {
+      "id": "q3",
+      "text": "Al Jazeera / BBC / Ukrainska Pravda, 20. Dez. 2026: Russische Drohnenangriffe in Saporischschja töten 4–5, verletzen Dutzende; Ukraine trifft Kertsch-Brücke mit über 200 Drohnen und Raketen, Eisenbahnverkehr gestoppt.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+    },
+    {
+      "id": "q4",
+      "text": "Reuters / Times of Israel, 20. Dez. 2026: Autobombe in Safadasht bei Teheran tötet zwei; Medien sprechen von gezielter Tötung eines Technikers.",
+      "url": "https://www.reuters.com/world/middle-east/two-killed-vehicle-explosion-near-irans-capital-2026-12-20/"
+    },
+    {
+      "id": "q5",
+      "text": "Wikipedia Current Events, 20. Dez. 2026: Beirut-Schießerei, Gaza-Beschüsse, Jordanien-Hinrichtungen, Bangladesch-Unruhen u. a.",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+    }
+  ],
+  "yesterday": {
+    "slug": "2026-11-27",
+    "title": "Das Wasser, das weiter stockt, und die Stimmen, die den nächsten Schlag nennen",
+    "teaser": "Ein Wasser hält den Atem an, während Techniker fallen und Warnungen den Winter nicht wärmer machen."
+  },
+  "openTomorrow": "Hormus ohne Unterschrift · Das östliche Feld · Das Horn ruht · Die alte Urne (schließen?) · Die Urne in Jerusalem ruht",
+  "body": "<p>Es gibt Morgen, an denen das Wasser einer Enge den Atem weiter anhalten lässt, weil nur noch ein Bruchteil der Schiffe den alten Weg findet, während im Osten eine Brücke unter Feuer steht, die den Zug verliert, und während Stimmen die kurzen Pausen schon nennen, die der Kalender für Weihnachten verspricht, ohne dass die Fronten stillstehen. Der einundzwanzigste Dezember 2026 ist so ein Morgen. In der Straße von Hormus bleiben die AIS-sichtbaren Durchfahrten bei acht am Vortag, darunter ein einzelner Tanker, und der Sieben-Tage-Schnitt liegt weiter bei etwa zehn gegen die fünfundachtzig vor der Krise; zur selben Stunde meldet die britische Seefahrtsbehörde, dass ein Bulk Carrier und ein Tanker von Projektilen getroffen wurden, Feuer an Bord brach und die Brände gelöscht werden konnten, ohne dass Opfer gezählt wurden. Im Osten treffen russische Drohnen Saporischschja und nehmen vier bis fünf Menschen, verletzen Dutzende; die ukrainische Seite antwortet mit einem mehrstufigen Schlag auf die Kertsch-Brücke, über zweihundert Drohnen und Raketen, und meldet, dass der Eisenbahnverkehr gestoppt sei. Geplante Waffenruhen für die Weihnachtstage und das Neue Jahr werden angekündigt, während die Generalstäbe weiter Zusammenstöße zählen. Am Horn steht die Stadt noch unter der eigenen Uniform ohne neuen Brief, die alte Urne, die die Stichwahl trug, schweigt, und die Urne in Jerusalem bleibt ohne neuen Zuwachs. Die Chronik liest den Tag nicht als einzelne Depesche, sondern als den Druck, der auf dem Wasser und auf der Brücke liegt, während die Zählungen ruhen.</p>\n<h3>I. Das Nadelöhr, das noch zählt</h3>\n<p>Was der siebenundzwanzigste November als fortgesetzte Enge gelesen hatte, in der nur zwei sichtbare Schiffe den Atem fanden und Techniker in Kuwait fielen, steht am Montag als fortgesetzte Beschränkung, die der Kalender nicht löst und die die neuen Treffer noch enger macht. Acht AIS-sichtbare kommerzielle Durchfahrten zählt die unabhängige Aufzeichnung am zwanzigsten Dezember, fünf einwärts, drei auswärts, darunter ein Tanker; der Verkehr der vergangenen Woche liegt weiter bei etwa zehn pro Tag gegen die fünfundachtzig vor der Krise, ein Bruchteil, den keine Begleitung und keine Aussage auf den alten Stand hebt. Zur selben Stunde berichtet die britische Seefahrtsbehörde von zwei getrennten Vorfällen: ein Bulk Carrier wird am Heck von einem Projektil getroffen und gerät in Brand, ein Tanker am Bug, das Feuer wird gelöscht, keine Opfer und keine Umweltfolgen werden gemeldet. Iranische Stellen sprechen weiter von Genehmigungen und von Minen, während die sichtbaren Schiffe den Atem anhalten und der Preis auf dem Wasser bleibt. Ein Wasser, das nur acht Schiffe durchlässt, während Projektilen Feuer an Bord setzen und die andere Seite die Verantwortung bestreitet oder schweigt, ist keine Unterschrift. Es ist der Rand eines Kalenderblatts, das niemand auf dem Tisch liegen lässt, und die Chronik hält fest, dass die Enge den Preis und den Atem trägt, solange die Wiedereröffnung als Aussage und nicht als Tat ankommt und solange die Schiffe die Nachbarn treffen, die nicht am Tisch sitzen. <a class=\"src\" href=\"#q1\">1</a> <a class=\"src\" href=\"#q2\">2</a></p>\n<blockquote>Ein Wasser, das den Atem anhalten lässt, und Projektilen, die Feuer an Bord setzen, teilen denselben Druck. Das Buch macht aus der einen Meldung keinen freien Weg.</blockquote>\n<p>Was die vorangegangenen Tage als fortgesetzte Beschränkung gelesen hatten, bekommt am Sonntag einen Zuwachs, der die andere Seite der Enge nennt: eine Autobombe in Safadasht, westlich von Teheran, tötet zwei Menschen, einen Techniker einer privaten Firma und seinen Fahrer. Iranische Medien sprechen von einer gezielten Tötung mit Sicherheitsmotiv; die Behörden untersuchen, während die Chronik festhält, dass der Krieg, der die Straße verengt, auch die Straßen im eigenen Land trifft, ohne dass eine Klausel die Schiffe wieder durchlässt. <a class=\"src\" href=\"#q4\">4</a></p>\n<h3>II. Die Brücke, die den Zug verliert</h3>\n<p>Was der siebenundzwanzigste November als Stimmen gelesen hatte, die den nächsten Massenschlag nennen und den Rückzug verlangen, ohne dass die Fronten stillstehen, bekommt am Sonntag und Montag einen Zuwachs, der die Schäden und die Antwort denselben Tag teilen lässt. Russische Drohnen treffen Saporischschja und nehmen vier bis fünf Menschen, verletzen Dutzende, darunter Kinder; Energieanlagen und Wohnungen werden beschädigt, Zehntausende ohne Strom. Zur selben Stunde führt die ukrainische Seite einen mehrstufigen Schlag auf die Kertsch-Brücke: über zweihundert Drohnen und Raketen, Treffer am Bogen, an der Stütze und am Gleisbett der Eisenbahn, und meldet, dass der Verkehr gestoppt sei. Russische Stellen bestätigen den Angriff und die Unterbrechung. Geplante kurze Waffenruhen für die Weihnachtstage und das Neue Jahr werden angekündigt, während die Generalstäbe weiter Dutzende Zusammenstöße zählen und die langen Schäge die Netze und die Städte treffen. Eine Brücke, die den Zug verliert, und Stimmen, die die Pause schon nennen, während die Drohnen weiterfliegen, ist kein Waffenstillstand. Sie ist der Rand eines Winters, der den fünften nicht wärmer macht, und die Chronik hält fest, dass die Schäden wieder geöffnet sind, während die Schäge die Wege nehmen, die die Städte und die Netze teilen. <a class=\"src\" href=\"#q3\">3</a></p>\n<h3>III. Was das Buch nicht verschweigen darf</h3>\n<p>Am Rande, und deshalb leicht zu überlesen, stirbt ein Mensch und werden dreiundzwanzig verletzt bei einer Schießerei nach einer Hisbollah-Demonstration in Beirut gegen Entwaffnungspläne. In Gaza töten israelische Beschüsse fünf Palästinenser trotz der Waffenruhe vom Oktober. Jordanien hängt neun Verurteilte wegen Terrorakten, darunter die Täter eines Kirchenanschlags und eines Botschaftsüberfalls. In Bangladesch werden Sicherheitskräfte in neun Bezirken verstärkt, nachdem Proteste für die Rückkehr der früheren Premierministerin Tote gefordert hatten. In Indien sterben neun bei einem Lagerhausbrand in Surat; in Italien fordert ein Unfall auf der Autobahn drei Tote. Die große Politik liebt die Bühne. Das Leben selbst verteilt sich auf die Fußnoten, und keine von ihnen öffnet die Enge oder füllt die fehlenden Sitze oder wärmt den Winter. <a class=\"src\" href=\"#q5\">5</a></p>\n<h3>Beschluss des Chronisten</h3>\n<p>Wenn diese Geschichte eine Moral hätte, wäre sie billig. Sie hat keine. Sie hat ein Wasser, das den Atem weiter anhalten lässt, während Projektilen Feuer an Bord setzen und die andere Seite schweigt oder bestreitet. Sie hat eine Brücke, die den Zug verliert, und Stimmen, die die kurzen Pausen schon nennen, und Fronten, die nicht stillstehen. Sie hat Urnen, die schweigen, und Seeleute und Zivilisten, deren Namen die Chronik nicht füllt.</p>\n<p>Das Weltbuch legt den Finger auf die Enge, in der nur noch acht Schiffe den Atem finden, und auf die Brücke, die unter Feuer den Zug verliert. Es wartet, ob der Bruchteil die Schiffe wieder durchlässt oder nur ein weiteres Blatt bleibt, das niemand unterschreibt, ob die Stimmen im Osten eine Straße finden oder nur weitere Alarme und kurze Pausen brauchen, und ob die ruhenden Urnen irgendwann eine Regierung formen oder die nächste Zählung verlangen.</p>"
+}
